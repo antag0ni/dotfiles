@@ -1,12 +1,21 @@
+set nocompatible
+filetype plugin indent on
 syntax on
-set tabstop=2
-set shiftwidth=2
-set expandtab
-set ai
-set smartindent
-set number
-set hlsearch
+
+set background=dark
+silent! colorscheme catppuccin
+set number relativenumber
 set ruler
-colorscheme retrobox
-set bg=dark
-highlight Comment ctermfg=green
+
+set tabstop=4 shiftwidth=4 softtabstop=4
+set expandtab autoindent
+
+set hlsearch incsearch
+set ignorecase smartcase
+
+set mouse=a
+set backspace=indent,eol,start
+
+autocmd FileType make setlocal noexpandtab
+
+
