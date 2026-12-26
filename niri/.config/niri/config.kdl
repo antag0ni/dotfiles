@@ -84,7 +84,7 @@ layout {
     background-color "#000000"
 
     // Space between windows and around the screen edge.
-    gaps 0
+    gaps 8
 
     // When to centre a column after focus changes: "never" | "always" | "on-overflow".
     center-focused-column "never"
@@ -111,7 +111,7 @@ layout {
 
     // Always-visible border around windows.
     border {
-        width 1
+        width 2
         active-color "#555555"
         inactive-color "#1f1f1f"
         urgent-color "#9b0000"      // windows requesting attention
