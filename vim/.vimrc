@@ -3,7 +3,7 @@ filetype plugin indent on
 syntax on
 
 set background=dark
-silent! colorscheme catppuccin
+silent! colorscheme elford
 set number relativenumber
 set ruler
 
