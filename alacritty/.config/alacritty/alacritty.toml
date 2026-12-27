@@ -1,7 +1,7 @@
 [general]
-# import = [
-#    "~/.config/alacritty/themes/themes/tokyo_night.toml"
-#]
+import = [
+    "~/.config/alacritty/themes/kitty.toml"
+]
 
 [window.padding]
 x = 10
