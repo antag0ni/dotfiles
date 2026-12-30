@@ -45,6 +45,11 @@ input {
         tap             // tap-to-click
         natural-scroll  // content follows the fingers
     }
+
+    mouse {
+        accel-speed 0.1
+        accel-profile "flat"
+    }
 }
 
 
